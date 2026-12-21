@@ -1,12 +1,12 @@
-"""Cat knocking-it-over excuse, revised after Gemini review.
+"""Cat knocking-it-over excuse, Astra-reviewed.
 
-Gemini's arrogant cat kept; the acceptance-speech twist
-replaced the rug texture line."""
+Astra cut the stacked clauses after the premise so the shelf
+to floor reversal lands faster with a cleaner cat alibi."""
 
 import os
 
 LINE = (
-    'I did not knock it over; I promoted it to the floor, where it can finally be admired at paw level, and the crash was its acceptance speech.'
+    "I didn't knock it over; I relocated it to the only shelf with an unobstructed view of the floor."
 )
 
 
