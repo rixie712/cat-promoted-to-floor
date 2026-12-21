@@ -1,4 +1,4 @@
-"""Cat knocking-it-over excuse, first draft after Gemini review.
+"""Cat knocking-it-over excuse, revised after Gemini review.
 
 Gemini's arrogant cat kept; the acceptance-speech twist
 replaced the rug texture line."""
